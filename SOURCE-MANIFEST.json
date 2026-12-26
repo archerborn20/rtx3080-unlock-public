@@ -31,7 +31,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "7962625c637ed4e116f83ae9240e93f7f2e80beb5a5660c37fa06ae122c72914"
+      "sha256": "adae5f2a46826c83b36f8120a641b866aa45c45bc3c04158786f57ac6388ad0b"
     },
     {
       "path": "TESTING.md",
@@ -2654,12 +2654,20 @@
       "sha256": "cdf7216af3a923a578ec1545418bceb98081c598e74532910205a52a1b1551dd"
     },
     {
+      "path": "tools/diagnose_usb.py",
+      "sha256": "c5bb30a7a995c279a945ab7e37e1448a8416b6b9122e013d2af2fc3ce65dee2f"
+    },
+    {
       "path": "tools/package_usb.py",
       "sha256": "4a837f0ca18353adf0c6252a86accc7b4cd34f4d37e2f950714d886427133b75"
     },
     {
       "path": "tools/source_manifest.py",
       "sha256": "ce875e837d5224b81a79d2586adb54cef1a474037754a551b500edc816a1efa4"
+    },
+    {
+      "path": "tools/test_diagnose_usb.py",
+      "sha256": "9a087629492ac3a463d2cd66e41ca1307a15cb7f12aecff6db19c32b159bf4b6"
     },
     {
       "path": "tools/test_package_usb.py",
